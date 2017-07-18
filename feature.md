@@ -12,8 +12,8 @@
 * if the player click on the mouse, on the position of inventory hud, open the inventory menu
 
 # Commands
-* `/clear` clear inventory of player
-* `/mute` stop the music
+* `/clear` clear inventory of player ✅ 
+* `/mute` stop the music 
 * `/play` start the music
 * `/map <filepath>` unload the map and load the new if possible
 * `/reload` reload all the game
@@ -24,7 +24,7 @@
 * `/kill` set health of player at 0
 * `/god` set player god, he can't take dommage
 * `/rename <name>` rename the player by <name>
-* `/exit || /close` close the program
+* `/exit || /close` close the program ✅ 
 
 # Patch
 * if the player press 'delete' in tchat mode, permit to delete the last char recursivly
