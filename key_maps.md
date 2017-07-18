@@ -11,6 +11,8 @@
 
 `esc` permit the player to escape the program
 
+`+` if the player is near a breakable wall, he remove this block on the map
+
 # if chat is enabled
 ### only unixcase a-z && 0-9
 `enter numpad` permit the user to post his message
