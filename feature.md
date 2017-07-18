@@ -17,12 +17,20 @@
 * `/play` start the music
 * `/map <filepath>` unload the map and load the new if possible
 * `/reload` reload all the game
+* `/noclip` permit the user to clip wall. {except 0 and max}
+* `/speed <level>` add an speed accuracy for player
+* `/heal` heal the player
+* `/damage <amout>` damage the player of amount damage
+* `/kill` set health of player at 0
+* `/god` set player god, he can't take dommage
 
 # Patch
 * if the player press 'delete' in tchat mode, permit to delete the last char recursivly
 
-
 # Upgrade
 * On start, print a screen loader
 * On start, pre-load all the map on the map folder
-
+* On start, permit the user to bind his key
+* On start, permit the user to disable or not chat
+* On start, permit the user to disable music
+* If Player life is under < 0 and godmod disabled display ko screen
