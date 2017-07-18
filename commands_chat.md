@@ -14,3 +14,8 @@ usage : `/give <itemid>`
 give to the player the itemid defined in the configuration file
 
 ⚠️ this command is not enabled
+
+# MUSIC
+usage : `/music next`
+
+Change the music ingame
