@@ -8,6 +8,6 @@ bonus:
 - chat {gestion d'un mini chat ingame + gestion de cheat /tp /destroy }
 - carte
 - fluidite
-- Inventaire {disabled} {Gestion automatique de l'inventaire de l'utilisateur avec /give}
+- Inventaire {Gestion automatique de l'inventaire de l'utilisateur avec /give} {NO HUD}
 - Items {Gestions automatique des items du jeu via un fichier de config}
 - calcul multi-thread
