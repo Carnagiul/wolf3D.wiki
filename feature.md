@@ -1,8 +1,3 @@
-# HUD
-* Add hud for inventory slot and past item inside this
-* Add hud if the player have an arms in the hand (slot1)
-* Add icone HUD for access to inventory player
-
 # User Interaction
 * Add user interaction with `R` for realod you're arms
 * When the player reload his arms play a sound
