@@ -51,3 +51,11 @@ use this command for clearing you're inventory
 # GOD
 usage : `/god`
 change the status of the player between god or player (remove all damage)
+
+# STOP
+usage : `/stop`
+stop the playlist
+
+# PLAY
+usage : `/play`
+play the playlist
