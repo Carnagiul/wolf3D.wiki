@@ -13,7 +13,6 @@
 * `/reload` reload all the game
 * `/noclip` permit the user to clip wall. {except 0 and max}
 * `/speed <level>` add an speed accuracy for player
-* `/god` set player god, he can't take dommage
 
 # Patch
 * if the player press 'delete' in tchat mode, permit to delete the last char recursivly
