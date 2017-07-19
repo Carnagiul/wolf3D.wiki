@@ -27,3 +27,15 @@ give an amount of damage to the player. if damage > life, set life to 0
 # HEAL
 usage : `/heal`
 set the life player to 100
+
+# KILL
+usage : `/kill`
+set the life to the player at 0 and close the game
+
+# EXIT
+usage : `/exit`
+close the program
+
+# CLOSE
+usage : `/close`
+close the program
