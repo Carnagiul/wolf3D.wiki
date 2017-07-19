@@ -19,3 +19,11 @@ give to the player the itemid defined in the configuration file
 usage : `/music next`
 
 Change the music ingame
+
+# DAMAGE
+usage : `/damage <nb>`
+give an amount of damage to the player. if damage > life, set life to 0
+
+# HEAL
+usage : `/heal`
+set the life player to 100
