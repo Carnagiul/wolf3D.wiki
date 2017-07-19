@@ -19,7 +19,6 @@
 * `/reload` reload all the game
 * `/noclip` permit the user to clip wall. {except 0 and max}
 * `/speed <level>` add an speed accuracy for player
-* `/kill` set health of player at 0 ✅ 
 * `/god` set player god, he can't take dommage
 * `/rename <name>` rename the player by <name> ✅ 
 * `/exit || /close` close the program ✅ 
@@ -33,4 +32,3 @@
 * On start, permit the user to bind his key
 * On start, permit the user to disable or not chat
 * On start, permit the user to disable music
-* Implements death ✅ 
