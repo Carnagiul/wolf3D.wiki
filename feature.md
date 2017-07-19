@@ -21,7 +21,7 @@
 * `/speed <level>` add an speed accuracy for player
 * `/heal` heal the player ✅ 
 * `/damage <amout>` damage the player of amount damage ✅ 
-* `/kill` set health of player at 0
+* `/kill` set health of player at 0 ✅ 
 * `/god` set player god, he can't take dommage
 * `/rename <name>` rename the player by <name> ✅ 
 * `/exit || /close` close the program ✅ 
