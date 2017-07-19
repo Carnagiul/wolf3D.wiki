@@ -19,8 +19,6 @@
 * `/reload` reload all the game
 * `/noclip` permit the user to clip wall. {except 0 and max}
 * `/speed <level>` add an speed accuracy for player
-* `/heal` heal the player ✅ 
-* `/damage <amout>` damage the player of amount damage ✅ 
 * `/kill` set health of player at 0 ✅ 
 * `/god` set player god, he can't take dommage
 * `/rename <name>` rename the player by <name> ✅ 
@@ -36,4 +34,3 @@
 * On start, permit the user to disable or not chat
 * On start, permit the user to disable music
 * If Player life is under < 0 and godmod disabled display ko screen
-* Implement life ✅ 
