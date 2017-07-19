@@ -39,3 +39,11 @@ close the program
 # CLOSE
 usage : `/close`
 close the program
+
+# RENAME
+usage : `/rename <name>`
+use this commande for rename you're player
+
+# CLEAR
+usage : `/clear`
+use this command for clearing you're inventory
