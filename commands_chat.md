@@ -13,7 +13,7 @@ usage : `/give <itemid>`
 
 give to the player the itemid defined in the configuration file
 
-⚠️ if you're inventory is full, the command clear you're inventory and add item to the first pos
+⚠️ if you're inventory is full, a error msg display you to do /clear
 
 # MUSIC
 usage : `/music next`
