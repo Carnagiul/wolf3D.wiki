@@ -36,3 +36,4 @@
 * On start, permit the user to disable or not chat
 * On start, permit the user to disable music
 * If Player life is under < 0 and godmod disabled display ko screen
+* Implement life ✅ 
