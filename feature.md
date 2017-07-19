@@ -4,7 +4,7 @@
 * Add icone HUD for access to inventory player
 
 # User Interaction
-* Add user interaction with r for realod you're arms
+* Add user interaction with `R` for realod you're arms
 * When the player reload his arms play a sound
 * When the player interact with the element play a sound
 * if the player lost an item play a sound
@@ -12,7 +12,6 @@
 * if the player click on the mouse, on the position of inventory hud, open the inventory menu
 
 # Commands
-* `/clear` clear inventory of player ✅ 
 * `/mute` stop the music 
 * `/play` start the music
 * `/map <filepath>` unload the map and load the new if possible
@@ -20,7 +19,6 @@
 * `/noclip` permit the user to clip wall. {except 0 and max}
 * `/speed <level>` add an speed accuracy for player
 * `/god` set player god, he can't take dommage
-* `/rename <name>` rename the player by <name> ✅ 
 
 # Patch
 * if the player press 'delete' in tchat mode, permit to delete the last char recursivly
