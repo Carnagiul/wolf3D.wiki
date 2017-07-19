@@ -47,3 +47,7 @@ use this commande for rename you're player
 # CLEAR
 usage : `/clear`
 use this command for clearing you're inventory
+
+# GOD
+usage : `/god`
+change the status of the player between god or player (remove all damage)
