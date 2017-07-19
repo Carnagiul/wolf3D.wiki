@@ -7,8 +7,6 @@
 * if the player click on the mouse, on the position of inventory hud, open the inventory menu
 
 # Commands
-* `/mute` stop the music 
-* `/play` start the music
 * `/map <filepath>` unload the map and load the new if possible
 * `/reload` reload all the game
 * `/noclip` permit the user to clip wall. {except 0 and max}
