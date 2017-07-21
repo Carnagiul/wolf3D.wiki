@@ -21,3 +21,23 @@
 * On start, permit the user to bind his key
 * On start, permit the user to disable or not chat
 * On start, permit the user to disable music
+
+# Entities
+* Adding Entities on the map ✅ 
+* Entities can attack the player
+* the player can't pass throw some entities
+* the player can pass throw some entities
+* the player can take some entities on the ground
+* the player can drop some entities on the ground
+* Entities have health
+* Player can attack entities
+* Some entities can give a damage radius
+* Some entities can give a health regeneration in radius
+* Some entities can permit the player to reload in radius
+* Some entities can give a bonus damage radius
+* Some entities can found the player
+* Some entities on death give points
+* Some entities on death give damage
+* Some entities on death give drop
+* The player can destruct some entities
+* Some entities are invulnerable
