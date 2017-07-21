@@ -41,3 +41,6 @@
 * Some entities on death give drop
 * The player can destruct some entities
 * Some entities are invulnerable
+* Optimisation framerate entities with multithread
+* Entities have radius detection
+* Entities can spawn randomly on the map
