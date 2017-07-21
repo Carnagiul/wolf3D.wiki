@@ -8,7 +8,7 @@
 
 # Commands
 * `/map <filepath>` unload the map and load the new if possible
-* `/spawnentity <typeid> <intx> <inty>` unload the map and load the new if possible
+* `/spawnentity <typeid> <intx> <inty>` unload the map and load the new if possible ✅ 
 * `/reload` reload all the game
 * `/noclip` permit the user to clip wall. {except 0 and max}
 * `/speed <level>` add an speed accuracy for player
